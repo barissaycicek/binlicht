@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/logos/binlicht-logo.webp">
+    <title>Binlicht</title>
+    <!-- Modern Sans-Serif Font per Apple Aesthetic -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="subpage">
+
+    <!-- Header & Navigation System -->
+    <header id="main-header" class="scrolled"> <!-- Defaulting to scrolled visually for inner pages -->
+        <div class="header-content">
+            <!-- Brand is clickable and routes to index -->
+            <a href="/" class="brand">
+                <img src="assets/logos/logo-white.webp" alt="Binlicht" class="logo-img white-logo" fetchpriority="high" loading="eager">
+                <img src="assets/logos/logo-dark.webp" alt="Binlicht" class="logo-img dark-logo" fetchpriority="high" loading="eager">
+            </a>
+
+            <div class="mobile-menu-wrapper" id="mobile-menu">
+                <nav class="nav-links">
+                    <a href="/" data-i18n="home">HOME</a>
+                    <a href="produkte.html" data-i18n="products">PRODUKTE</a>
+                    <a href="kontakt.html" data-i18n="contact">KONTAKT</a>
+                </nav>
+            </div>
+
+            <div class="header-actions">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <svg class="icon moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="icon sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <div class="lang-selector">
+                    <button id="lang-toggle" class="icon-btn" aria-label="Select Language">
+                        <img src="https://flagcdn.com/w40/de.png" alt="Language" id="current-lang-flag">
+                    </button>
+                    <div class="lang-popup glass" id="lang-popup">
+                        <button class="lang-option" data-lang="de">
+                            <img src="https://flagcdn.com/w40/de.png" alt="Germany Flag"> Deutsch
+                        </button>
+                        <button class="lang-option" data-lang="en">
+                            <img src="https://flagcdn.com/w40/gb.png" alt="UK Flag"> English
+                        </button>
+                    </div>
+                </div>
+
+
+                <button id="mobile-menu-btn" class="icon-btn hamburger-btn" aria-label="Menu">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="content-section" style="padding-top: 160px; min-height: 80vh;">
+            <div class="glass" style="padding: 60px; border-radius: 32px; display: inline-block;">
+                <h3 data-i18n="contact">KONTAKT</h3>
+                <p>Coming Soon...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p class="cookie-lang-content lang-de">
+            Copyright &copy; 2026 <a href="https://www.kleinanzeigen.de/pro/BINLICHT" target="_blank" rel="noopener noreferrer">Binlicht</a>. Alle Rechte vorbehalten. | <button class="cookie-link open-cookie-policy">Cookie-Richtlinie</button>
+        </p>
+        <p class="cookie-lang-content lang-en">
+            Copyright &copy; 2026 <a href="https://www.kleinanzeigen.de/pro/BINLICHT" target="_blank" rel="noopener noreferrer">Binlicht</a>. All rights reserved. | <button class="cookie-link open-cookie-policy">Cookie Policy</button>
+        </p>
+    </footer>
+
+    <div id="cookie-modal" class="cookie-modal-overlay">
+        <div class="cookie-modal-content glass">
+            <button id="close-cookie-modal" class="close-btn" aria-label="Close Modal">&times;</button>
+            <div id="cookie-policy-container">
+                <!-- Injected via script.js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
